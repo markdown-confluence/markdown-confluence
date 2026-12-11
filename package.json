@@ -47,7 +47,7 @@
 		"@vitest/runner": "4.1.11",
 		"effect": "4.0.0-rc.112",
 		"husky": "^9.1.7",
-		"minimatch": "10.2.6",
+		"minimatch": "11.0.10",
 		"mutation-testing-elements": "3.7.3",
 		"mutation-testing-metrics": "3.7.3",
 		"oxlint": "1.66.0",
